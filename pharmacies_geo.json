@@ -6840,8 +6840,23 @@
    "geo_display": "St. Jakobs Apotheke, 5, Bürgermeister-Franz-Ditsch-Straße, Prittriching, Landkreis Landsberg am Lech, Bayern, 86931, Deutschland",
    "precision": "pharmacy",
    "geocoded": "2026-11-30"
+  },
+  "https://cannapreis.de/apotheke/cannabisapotheke-sueddeutschland/": {
+   "name": "Cannabisapotheke Süddeutschland Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/cannabisapotheke-sueddeutschland/",
+   "pickup": null,
+   "city": "Ansbach",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 49.2888745,
+   "lon": 10.5597693,
+   "geo_query": "Ansbach",
+   "geo_display": "Ansbach, Bayern, 91522, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-02"
   }
  },
- "updated": "2026-11-30T17:23:01Z",
+ "updated": "2026-12-02T00:14:25Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
