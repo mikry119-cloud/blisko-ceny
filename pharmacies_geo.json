@@ -6902,6 +6902,6 @@
    "geocoded": "2026-12-03"
   }
  },
- "updated": "2026-12-04T12:49:38Z",
+ "updated": "2026-12-04T12:59:32Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
