@@ -7195,8 +7195,38 @@
    "geo_display": "Ratingen, Kreis Mettmann, Nordrhein-Westfalen, Deutschland",
    "precision": "city",
    "geocoded": "2026-12-07"
+  },
+  "https://cannapreis.de/apotheke/loewen-apotheke-darmstadt/": {
+   "name": "Löwen Apotheke Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/loewen-apotheke-darmstadt/",
+   "pickup": null,
+   "city": "Darmstadt",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 49.872775,
+   "lon": 8.651177,
+   "geo_query": "Darmstadt",
+   "geo_display": "Darmstadt, Hessen, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-08"
+  },
+  "https://cannapreis.de/apotheke/steinach-apotheke/": {
+   "name": "Steinach Apotheke",
+   "url": "https://cannapreis.de/apotheke/steinach-apotheke/",
+   "pickup": null,
+   "city": "Abtsteinach",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 49.5438236,
+   "lon": 8.785113,
+   "geo_query": "Steinach Apotheke, Abtsteinach",
+   "geo_display": "Steinach Apotheke, 6, Löhrbacher Straße, Ober-Abtsteinach, Abtsteinach, Kreis Bergstraße, Hessen, 69518, Deutschland",
+   "precision": "pharmacy",
+   "geocoded": "2026-12-08"
   }
  },
- "updated": "2026-12-07T17:29:37Z",
+ "updated": "2026-12-08T17:07:43Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
