@@ -7225,8 +7225,53 @@
    "geo_display": "Steinach Apotheke, 6, Löhrbacher Straße, Ober-Abtsteinach, Abtsteinach, Kreis Bergstraße, Hessen, 69518, Deutschland",
    "precision": "pharmacy",
    "geocoded": "2026-12-08"
+  },
+  "https://cannapreis.de/apotheke/cura-green-heide-apotheke-paderborn/": {
+   "name": "Cura Green (Heide Apotheke, Paderborn) Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/cura-green-heide-apotheke-paderborn/",
+   "pickup": null,
+   "city": "Paderborn",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 51.7177044,
+   "lon": 8.752653,
+   "geo_query": "Paderborn",
+   "geo_display": "Paderborn, Kreis Paderborn, Nordrhein-Westfalen, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-10"
+  },
+  "https://cannapreis.de/apotheke/martinus-apotheke/": {
+   "name": "Martinus Apotheke Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/martinus-apotheke/",
+   "pickup": null,
+   "city": "Olpe",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 51.029482,
+   "lon": 7.8435278,
+   "geo_query": "Olpe",
+   "geo_display": "Olpe, Kreis Olpe, Nordrhein-Westfalen, 57462, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-10"
+  },
+  "https://cannapreis.de/apotheke/vivacanna-viva-apotheke/": {
+   "name": "VivaCanna (= Viva Apotheke)",
+   "url": "https://cannapreis.de/apotheke/vivacanna-viva-apotheke/",
+   "pickup": null,
+   "city": "Düsseldorf",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 51.2254018,
+   "lon": 6.7763137,
+   "geo_query": "Düsseldorf",
+   "geo_display": "Düsseldorf, Nordrhein-Westfalen, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-10"
   }
  },
- "updated": "2026-12-09T19:20:33Z",
+ "updated": "2026-12-10T21:17:10Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
