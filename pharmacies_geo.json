@@ -7660,8 +7660,23 @@
    "geo_display": "Zeppelin-Apotheke, 3, Zeppelinstraße, Blumenrod, Limburg, Limburg an der Lahn, Landkreis Limburg-Weilburg, Hessen, 65549, Deutschland",
    "precision": "pharmacy",
    "geocoded": "2026-12-11"
+  },
+  "https://cannapreis.de/apotheke/faust-apotheke/": {
+   "name": "Faust Apotheke",
+   "url": "https://cannapreis.de/apotheke/faust-apotheke/",
+   "pickup": null,
+   "city": "Bad Kreuznach",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 49.8429406,
+   "lon": 7.860609,
+   "geo_query": "Faust Apotheke, Bad Kreuznach",
+   "geo_display": "Faust Apotheke, 144, Mannheimer Straße, Neustadt, Bad Kreuznach, Landkreis Bad Kreuznach, Rheinland-Pfalz, 55543, Deutschland",
+   "precision": "pharmacy",
+   "geocoded": "2026-12-13"
   }
  },
- "updated": "2026-12-12T21:03:53Z",
+ "updated": "2026-12-13T20:17:16Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
