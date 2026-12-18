@@ -7735,8 +7735,38 @@
    "geo_display": "tri-Haus Apotheke Neheim, 9, Möhnestraße, Binnerfeld, Neheim, Arnsberg, Hochsauerlandkreis, Nordrhein-Westfalen, 59755, Deutschland",
    "precision": "pharmacy",
    "geocoded": "2026-12-17"
+  },
+  "https://cannapreis.de/apotheke/raths-apotheke-am-brauereiviertel/": {
+   "name": "Raths Apotheke am Brauereiviertel",
+   "url": "https://cannapreis.de/apotheke/raths-apotheke-am-brauereiviertel/",
+   "pickup": null,
+   "city": "Kiel",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 54.3227085,
+   "lon": 10.135555,
+   "geo_query": "Kiel",
+   "geo_display": "Kiel, Altenholz, Schleswig-Holstein, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-18"
+  },
+  "https://cannapreis.de/apotheke/theresien-apotheke/": {
+   "name": "Theresien Apotheke",
+   "url": "https://cannapreis.de/apotheke/theresien-apotheke/",
+   "pickup": null,
+   "city": "Augsburg",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 48.3565796,
+   "lon": 10.8861627,
+   "geo_query": "Theresien Apotheke, Augsburg",
+   "geo_display": "Theresien Apotheke, 38, Gögginger Straße, Antonsviertel, Augsburg, Bayern, 86159, Deutschland",
+   "precision": "pharmacy",
+   "geocoded": "2026-12-18"
   }
  },
- "updated": "2026-12-17T11:59:20Z",
+ "updated": "2026-12-18T11:39:37Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
