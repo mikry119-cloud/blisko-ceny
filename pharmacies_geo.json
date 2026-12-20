@@ -7765,8 +7765,53 @@
    "geo_display": "Theresien Apotheke, 38, Gögginger Straße, Antonsviertel, Augsburg, Bayern, 86159, Deutschland",
    "precision": "pharmacy",
    "geocoded": "2026-12-18"
+  },
+  "https://cannapreis.de/apotheke/europa-apotheke/": {
+   "name": "Europa Apotheke Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/europa-apotheke/",
+   "pickup": null,
+   "city": "Hamburg",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 53.5501721,
+   "lon": 10.0013165,
+   "geo_query": "Hamburg",
+   "geo_display": "Hamburg, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-20"
+  },
+  "https://cannapreis.de/apotheke/fox20/": {
+   "name": "Fox20 Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/fox20/",
+   "pickup": null,
+   "city": "München",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 48.1371079,
+   "lon": 11.5753822,
+   "geo_query": "München",
+   "geo_display": "München, Bayern, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-20"
+  },
+  "https://cannapreis.de/apotheke/sued-apotheke-lippstadt/": {
+   "name": "Süd Apotheke Lippstadt Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/sued-apotheke-lippstadt/",
+   "pickup": null,
+   "city": "Lippstadt",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 51.6747074,
+   "lon": 8.347194,
+   "geo_query": "Lippstadt",
+   "geo_display": "Lippstadt, Kreis Soest, Nordrhein-Westfalen, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-20"
   }
  },
- "updated": "2026-12-19T11:03:31Z",
+ "updated": "2026-12-20T11:08:34Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
