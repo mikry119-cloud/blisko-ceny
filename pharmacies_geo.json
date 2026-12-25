@@ -7870,8 +7870,53 @@
    "geo_display": "Essen, Nordrhein-Westfalen, Deutschland",
    "precision": "city",
    "geocoded": "2026-12-23"
+  },
+  "https://cannapreis.de/apotheke/canap-goetz-apotheke/": {
+   "name": "Canapé (= Götz Apotheke)",
+   "url": "https://cannapreis.de/apotheke/canap-goetz-apotheke/",
+   "pickup": null,
+   "city": "Petershausen",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 48.4087889,
+   "lon": 11.4698608,
+   "geo_query": "Petershausen",
+   "geo_display": "Petershausen, Landkreis Dachau, Bayern, 85238, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-25"
+  },
+  "https://cannapreis.de/apotheke/myweed24-kleeblatt-apotheke-am-ostwall/": {
+   "name": "MyWeed24 (=Kleeblatt Apotheke am Ostwall)",
+   "url": "https://cannapreis.de/apotheke/myweed24-kleeblatt-apotheke-am-ostwall/",
+   "pickup": null,
+   "city": "Krefeld",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 51.3331205,
+   "lon": 6.5623343,
+   "geo_query": "Krefeld",
+   "geo_display": "Krefeld, Nordrhein-Westfalen, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-25"
+  },
+  "https://cannapreis.de/apotheke/sanvivo-cannabis-apotheke/": {
+   "name": "Sanvivo Cannabis Apotheke",
+   "url": "https://cannapreis.de/apotheke/sanvivo-cannabis-apotheke/",
+   "pickup": null,
+   "city": "München",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 48.1371079,
+   "lon": 11.5753822,
+   "geo_query": "München",
+   "geo_display": "München, Bayern, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-25"
   }
  },
- "updated": "2026-12-24T12:48:50Z",
+ "updated": "2026-12-25T12:37:05Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
