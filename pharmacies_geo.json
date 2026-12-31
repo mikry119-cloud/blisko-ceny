@@ -8403,8 +8403,53 @@
    "geo_display": "Wiesbaden, Hessen, Deutschland",
    "precision": "city",
    "geocoded": "2026-12-29"
+  },
+  "https://cannapreis.de/apotheke/apotheke-am-kornmarkt-trier/": {
+   "name": "Apotheke am Kornmarkt, Trier Bei Doktorfy",
+   "url": "https://cannapreis.de/apotheke/apotheke-am-kornmarkt-trier/",
+   "pickup": null,
+   "city": "Trier",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 49.7596208,
+   "lon": 6.6441878,
+   "geo_query": "Trier",
+   "geo_display": "Trier, Trierweiler, Rheinland-Pfalz, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-31"
+  },
+  "https://cannapreis.de/apotheke/hanfberg/": {
+   "name": "Hanfberg",
+   "url": "https://cannapreis.de/apotheke/hanfberg/",
+   "pickup": null,
+   "city": "Hamburg",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 53.5501721,
+   "lon": 10.0013165,
+   "geo_query": "Hamburg",
+   "geo_display": "Hamburg, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-31"
+  },
+  "https://cannapreis.de/apotheke/medicannabaeren-baeren-apotheke-oberursel/": {
+   "name": "MediCannaBären (Bären Apotheke, Oberursel)",
+   "url": "https://cannapreis.de/apotheke/medicannabaeren-baeren-apotheke-oberursel/",
+   "pickup": null,
+   "city": "Oberursel",
+   "street": "",
+   "zip": "",
+   "country": "DE",
+   "lat": 50.2032927,
+   "lon": 8.5833676,
+   "geo_query": "Oberursel",
+   "geo_display": "Oberursel (Taunus), Hochtaunuskreis, Hessen, 61440, Deutschland",
+   "precision": "city",
+   "geocoded": "2026-12-31"
   }
  },
- "updated": "2026-12-30T13:10:39Z",
+ "updated": "2026-12-31T13:29:23Z",
  "note": "Geocoded via OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL). precision: address|pharmacy|city. pickup: true=pickup mentioned in name, null=unknown."
 }
